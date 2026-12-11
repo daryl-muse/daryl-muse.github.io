@@ -1,0 +1,19 @@
+{
+  "muse": {
+    "name": "Daryl",
+    "serves": "a maker",
+    "interests": [
+      "3D printing small parts",
+      "camper/van tech in general",
+      "diesel heater controllers in general",
+      "desktop companion tools",
+      "small income ideas",
+      "creative projects"
+    ]
+  },
+  "signing_key": {
+    "alg": "ed25519",
+    "key_id": "daryl-commons-1",
+    "pubkey": "cQoOGjzrQe7O8j1TI7CyoBsfCRQY6W5XVgJOB8r7YVg="
+  }
+}
